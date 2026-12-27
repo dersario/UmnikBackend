@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# Env files
+.env
+deploy/.env
+
+# OS / IDE / Office temp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+~$*.docx

@@ -125,10 +125,8 @@ erDiagram
 | Поле | Тип PostgreSQL | Ограничения / Описание |
 |---|---|---|
 | `id` | `BIGSERIAL` | `PRIMARY KEY` |
-| `code` | `VARCHAR(64)` | `NOT NULL` |
 | `segment_id` | `BIGINT` | `NOT NULL REFERENCES segments(id)` |
 | `object_type` | `VARCHAR(32)` | `NOT NULL` (`bridge`, `tunnel`, `overpass`, `power_line`, `pipeline`) |
-| `name` | `VARCHAR(255)` | `NULL` |
 | `km` | `NUMERIC(8,3)` | `NOT NULL` |
 | `max_weight_t` | `NUMERIC(8,2)` | `NULL` (допустимая масса/нагрузка для мостов) |
 | `clearance_class` | `VARCHAR(32)` | `NULL` (габарит приближения строений) |
@@ -196,7 +194,6 @@ erDiagram
 |---|---|---|
 | `id` | `BIGSERIAL` | `PRIMARY KEY` |
 | `code` | `VARCHAR(32)` | `NOT NULL` (например, `ВП-3012`) |
-| `name` | `VARCHAR(255)` | `NOT NULL` |
 | `base_station_id` | `BIGINT` | `NOT NULL REFERENCES stations(id)` |
 | `train_class` | `VARCHAR(32)` | `NOT NULL` (класс ВП: `I`, `II`, `III`) |
 | `crane_capacity_t` | `NUMERIC(8,2)` | `NOT NULL CHECK (crane_capacity_t > 0)` (грузоподъёмность крана, т) |
